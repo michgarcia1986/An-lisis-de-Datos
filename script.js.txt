@@ -1,0 +1,23 @@
+function cargarDashboard(tipo){
+
+let url="https://app.powerbi.com/groups/me/reports/526b3831-194c-4a63-a145-e99c7518c280/a88f496733816eceec61?experience=power-bi";
+
+if(tipo=="ventas"){
+url="AQUI_LINK_POWERBI_VENTAS";
+}
+
+if(tipo=="productos"){
+url="AQUI_LINK_POWERBI_PRODUCTOS";
+}
+
+if(tipo=="regiones"){
+url="AQUI_LINK_POWERBI_REGIONES";
+}
+
+if(tipo=="clientes"){
+url="AQUI_LINK_POWERBI_CLIENTES";
+}
+
+document.getElementById("dashboardFrame").src=url;
+
+}
